@@ -212,6 +212,26 @@ Role-based parking platform: admins manage lots, spots and users, and customers 
 
 <td width="50%" valign="top">
 
+<h3>Chest X-Ray Disease Classification</h3>
+
+<em>DLGenAI NPPE 1 (Kaggle)</em>
+
+Classifies chest X-rays into 20 long-tailed classes with a pretrained DenseNet-121, a class-balanced sampler, a focal plus expected-cost loss, and a decision rule derived from the competition's asymmetric metric.
+
+<p>
+<img src="https://img.shields.io/badge/Python-2563EB?style=flat-square" alt="Python" />
+<img src="https://img.shields.io/badge/PyTorch-2563EB?style=flat-square" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Computer%20vision-2563EB?style=flat-square" alt="Computer vision" />
+<img src="https://img.shields.io/badge/DenseNet-2563EB?style=flat-square" alt="DenseNet" />
+</p>
+
+<a href="https://github.com/anubrata-de/chest-xray-disease-classification"><img src="https://img.shields.io/badge/Repository-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
+<a href="https://anubrata.vercel.app/projects/chest-xray-classification"><img src="https://img.shields.io/badge/Details-1D1B22?style=for-the-badge" alt="Details" /></a>
+
+</td>
+
+<td width="50%" valign="top">
+
 <h3>Log parsing on Loghub BGL and HDFS <img src="https://img.shields.io/badge/new-E2442F?style=flat-square" alt="new" /></h3>
 
 This repository parses the BGL and HDFS logs from Loghub into event templates, measures how accurate the parsing is, and writes the event sequences that the anomaly detection stage will use. This stage works on the labelled 2k samples; larger and more varied datasets come later.
@@ -227,26 +247,6 @@ This repository parses the BGL and HDFS logs from Loghub into event templates, m
 
 <a href="https://github.com/anubrata-de/log-parsing-bgl-hdfs"><img src="https://img.shields.io/badge/Repository-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
 <a href="https://anubrata.vercel.app/projects/log-parsing-bgl-hdfs"><img src="https://img.shields.io/badge/Details-1D1B22?style=for-the-badge" alt="Details" /></a>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>Chest X-Ray Disease Classification</h3>
-
-<em>DLGenAI NPPE 1 (Kaggle)</em>
-
-Classifies chest X-rays by finding despite heavy class imbalance, comparing DenseNet-121, EfficientNet-V2-S and ViT-B/16 backbones with a class-balanced sampler and focal loss.
-
-<p>
-<img src="https://img.shields.io/badge/Python-2563EB?style=flat-square" alt="Python" />
-<img src="https://img.shields.io/badge/PyTorch-2563EB?style=flat-square" alt="PyTorch" />
-<img src="https://img.shields.io/badge/Computer%20vision-2563EB?style=flat-square" alt="Computer vision" />
-<img src="https://img.shields.io/badge/DenseNet-2563EB?style=flat-square" alt="DenseNet" />
-</p>
-
-<a href="https://github.com/anubrata-de/chest-xray-disease-classification"><img src="https://img.shields.io/badge/Repository-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
-<a href="https://anubrata.vercel.app/projects/chest-xray-classification"><img src="https://img.shields.io/badge/Details-1D1B22?style=for-the-badge" alt="Details" /></a>
 
 </td>
 
